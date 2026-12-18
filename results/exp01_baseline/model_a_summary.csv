@@ -1,0 +1,2 @@
+model,best_epoch,epochs_completed,best_val_rmse_c,best_train_rmse_c,training_seconds,parameters
+Model A,49,69,2.116174690415949,1.7353231160364297,94.33218068399992,2785

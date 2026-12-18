@@ -1,0 +1,4 @@
+Model,Trainable parameters,Relative parameters to MLP
+MLP,1441,1.0
+GraphSAGE A,17921,12.436502428868842
+GraphSAGE B,17921,12.436502428868842

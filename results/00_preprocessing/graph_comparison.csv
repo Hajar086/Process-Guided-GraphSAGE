@@ -1,0 +1,10 @@
+Statistic,Original River-DL,GraphSAGE
+Nodes,455.0,455.0
+Directed connections,30532.0,2222.0
+Mean neighbors,67.1032967032967,4.883516311645508
+Median neighbors,44.0,5.0
+Minimum neighbors,1.0,1.0
+Maximum neighbors,430.0,5.0
+Nodes without neighbors,0.0,0.0
+Density (%),14.780461828919979,1.0756644236820447
+Self-loops,455.0,0.0

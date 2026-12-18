@@ -1,0 +1,13 @@
+{
+    "architecture": "MLP",
+    "best_trial": 6,
+    "best_validation_rmse_c": 1.9785356557452383,
+    "best_params": {
+        "hidden": 32,
+        "num_layers": 2,
+        "dropout": 0.1,
+        "learning_rate": 0.005,
+        "weight_decay": 0.0001
+    },
+    "best_epoch": 41
+}

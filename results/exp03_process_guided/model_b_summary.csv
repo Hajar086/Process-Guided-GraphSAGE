@@ -1,0 +1,2 @@
+model,best_epoch,epochs_completed,best_val_rmse_c,best_train_rmse_c,pretrain_seconds,finetune_seconds,total_training_seconds,parameters
+Process-guided GraphSAGE,59,79,1.7088583178898262,1.4921044221873383,121.21803014,572.53119734,693.74922748,17921

@@ -1,0 +1,3 @@
+Model,Process pretraining,Validation RMSE
+Optimized GraphSAGE A,False,1.6927355756694347
+Optimized GraphSAGE B,True,1.7088583178898262

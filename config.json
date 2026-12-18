@@ -1,0 +1,5 @@
+{
+  "obs": "data/raw/river-dl_data_prep/data_out/Obs_temp_flow_drb_full_no3558",
+  "phys": "data/raw/river-dl_data_prep/data_out/sntemp_inputs_outputs_drb_full_no3558",
+  "graph": "data/raw/river-dl/output_rgcn_test/prepped_rgcn.npz"
+}

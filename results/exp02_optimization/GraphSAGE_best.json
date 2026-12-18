@@ -1,0 +1,14 @@
+{
+    "architecture": "GraphSAGE",
+    "best_trial": 10,
+    "best_validation_rmse_c": 1.6927355756694347,
+    "best_params": {
+        "hidden": 64,
+        "num_layers": 3,
+        "dropout": 0.1,
+        "learning_rate": 0.0005,
+        "weight_decay": 0.0001,
+        "top_k": 20
+    },
+    "best_epoch": 59
+}

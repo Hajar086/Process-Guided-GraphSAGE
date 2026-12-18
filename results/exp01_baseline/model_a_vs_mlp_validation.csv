@@ -1,0 +1,3 @@
+model,best_epoch,epochs_completed,best_val_rmse_c,best_train_rmse_c,training_seconds,parameters
+Model A,49,69,2.116174690415949,1.7353231160364295,94.33218068399992,2785
+MLP Baseline,70,90,2.0855480962100468,1.8693979921186699,31.91110566799989,1441

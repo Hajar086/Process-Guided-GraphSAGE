@@ -1,0 +1,13 @@
+File,Exists,Size (KB),Verified
+checkpoint_verification.csv,True,0.8984375,True
+evaluation_coverage.csv,True,0.09765625,True
+relative_improvements.csv,True,1.384765625,True
+spatial_comparisons.csv,True,1.0927734375,True
+test_rmse_comparison.png,True,185.9130859375,True
+hot_detection_all_runs.csv,True,1.59375,True
+hot_detection_summary.csv,True,1.0859375,True
+hot_detection_comparison.png,True,208.306640625,True
+paired_hot_detection.csv,True,0.5126953125,True
+model_complexity.csv,True,0.1376953125,True
+computational_efficiency.csv,True,0.4814453125,True
+final_master_results.csv,True,1.015625,True
